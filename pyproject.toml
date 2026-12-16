@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rag-content-licensing-tracker"
+version = "0.1.0"
+description = "Attribution and copyright licensing tracker for journalistic and third-party sources in RAG pipelines."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Muhammad Naza Firmansyah" }]
+dependencies = []
+
+[project.optional-dependencies]
+api = ["fastapi>=0.115.0", "uvicorn>=0.32.0"]
+
+[project.scripts]
+rag-licensing-tracker = "rag_licensing_tracker.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["rag_licensing_tracker*"]

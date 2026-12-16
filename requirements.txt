@@ -1,0 +1,4 @@
+# Core library uses Python standard library only (zero required dependencies).
+# Optional dependencies for FastAPI/Uvicorn API mode:
+fastapi>=0.115.0
+uvicorn>=0.32.0
