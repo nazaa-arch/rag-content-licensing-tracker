@@ -1,5 +1,7 @@
 # RAG Content Licensing & Attribution Tracker
 
+[![CI](https://github.com/nazaa-arch/rag-content-licensing-tracker/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/rag-content-licensing-tracker/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 **Attribution and copyright licensing tracker for journalistic and third-party sources in Retrieval-Augmented Generation (RAG) pipelines.**
 
 Inspired by [AMSI's advocacy for mandatory AI licensing of journalistic works under Indonesia's Copyright Bill (RUU Hak Cipta)](https://www.hukumonline.com/berita/a/amsi-dorong-aturan-platform-ai-wajib-bayar-lisensi-karya-jurnalistik-dalam-ruu-hak-cipta-lt6b1a43915a36d/), this repository provides a zero-dependency Python core library, CLI, REST API server (built-in stdlib + optional FastAPI), and a Next.js TypeScript compliance dashboard to automatically record article provenance, enforce licensing/opt-out policies, generate source citations, and audit publisher royalty accruals.
